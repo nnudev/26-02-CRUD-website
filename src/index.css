@@ -1,0 +1,5 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.6; }
+body { max-width: 720px; margin: 0 auto; padding: 16px; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; padding-bottom: 12px; border-bottom: 1px solid gray; }
+nav a.active { font-weight: 700; }
+input, textarea, button { font: inherit; padding: 6px 10px; }
